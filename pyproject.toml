@@ -1,0 +1,42 @@
+[tool.poetry]
+name = "nilpotent-notions-logo"
+version = "0.5.0"
+description = "Deterministic Python generator for the Nilpotent Notions LLC logo and animated splash SVG."
+authors = ["Nilpotent Notions LLC"]
+readme = "README.md"
+packages = [{ include = "nilnot_logo", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = ">=0.4"
+mypy = ">=1.8"
+
+[tool.poetry.group.export.dependencies]
+cairosvg = ">=2.7"
+pillow = ">=10"
+
+[tool.poetry.group.video]
+optional = true
+
+[tool.poetry.group.video.dependencies]
+numpy = ">=1.24"
+scipy = ">=1.11"
+playwright = ">=1.40"
+
+[tool.poetry.scripts]
+nilnot-logo = "nilnot_logo.cli:main"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+mypy_path = "src"

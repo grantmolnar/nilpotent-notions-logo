@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Nilpotent Notions logo — Lattice Muse</title>
+<desc id="desc">A double-N sawtooth monogram that can read as an active signal trace.</desc>
+<style><![CDATA[
+
+    .nn-stroke {
+        fill: none;
+        stroke: #D9D7EE;
+        stroke-width: 36.000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+    .nn-underline {
+        fill: none;
+        stroke: #D9D7EE;
+        stroke-width: 8.000;
+        stroke-linecap: round;
+        opacity: 0.98;
+    }
+    .nn-accent-stroke {
+        fill: none;
+        stroke: #D9D7EE;
+        stroke-width: 12.240;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        opacity: 0.90;
+    }
+    .nn-zero { fill: #7D72D6; }
+    .nn-guide { fill: #D9D7EE; opacity: 0.26; }
+    .nn-node { fill: #D9D7EE; opacity: 0.92; }
+    .wordmark {
+        fill: #D9D7EE;
+        font-family: Inter, Avenir Next, Avenir, Helvetica, Arial, sans-serif;
+        font-weight: 540;
+    }
+    
+]]></style>
+<g id="nilpotent-notions-logo-lattice-muse"><line x1="430.000" y1="610.000" x2="800.000" y2="610.000" class="nn-underline" />
+<path d="M 455.000 565.000 L 455.000 355.000 L 615.000 565.000 L 615.000 355.000 L 775.000 565.000 L 775.000 355.000" class="nn-stroke" />
+<circle cx="775.000" cy="355.000" r="10.000" fill="#D9D7EE" class="nn-zero" />
+<text x="615.00" y="662.00" text-anchor="middle" class="wordmark" font-size="32.00" letter-spacing="0.40">Nilpotent Notions LLC</text></g>
+</svg>
